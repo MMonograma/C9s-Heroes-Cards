@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <p>Descuentos 20%</p>
+
+        <h1>Nombre Tienda</h1>
+        
+    </header>
+    <main>
+        <div  class="conteiner-btn">
+        <a href="./index.html" class="btn-volver">Heroes</a>
+        </div>
+        <section class="contenedorgrande">
+            
+            <form action="resultado.html" method="get">
+            <h2>Añadí tu super!</h2>
+            <h3>Agrega tu personaje favorito completando las opciones</h3>
+        <div class="contenedorform">             
+            <div class="izq">               
+                <label for="nombre">*Nombre:</label>
+                <input type="text" name="nombre" id="nombre">
+                <label for="id_date">Fecha </label>
+                <input type="date" name="id_date" id="id_date">
+                <textarea name="descripcion" id="descripcion">Descripcion</textarea>
+                
+            </div>
+            <div class="der">
+                
+                    <label for="especie">*Especie</label>
+                    <select name="especie" id="especie">
+                        <option value="super">Ornitorrinco</option>
+                        <option value="asdes">Guepardo</option>
+                        <option value="hijitus">Sombreritus</option>
+                    </select>
+                    <Label for="file">Agregar Foto:</Label>
+                    <input type="file" name="file" accept=".jpg" >
+                    <label for="">Poderes: </label>
+                    <label for="fly"><input type="checkbox" name="fly" value="volar"> Volar</label>
+                    <label for="inteligente"><input type="checkbox" name="inteligente" value="superI">Super Inteligencia</label>
+                    <label for="laser"><input type="checkbox" name="laser" value="laser"> Vista de Rayos Laser</label>
+                    <label for="money"><input type="checkbox" name="money" value="money"> Billetera mata galan</label>
+                    <hr>
+                    <label for="">Tipo de Personaje</label>
+                    <label for="heroe"><input type="radio" name="heroe" id="heroe"> Heroé / Heroina</label>
+                    <label for="villano"><input type="radio" name="villano" id="villano"> Villano / Villana </label>
+            </div>
+        </div>
+            <button>AÑADIR</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

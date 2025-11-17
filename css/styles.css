@@ -11,17 +11,45 @@ header p{
     font-size: 20px;
 }
 header h1{
-    padding: 20px;
+    
     background-color:#00669F ;
     box-shadow: 5px 5px lightgrey;
     font-size: 40px;
-    margin-bottom: 50px;
+    
 }
 
 header{
 position: sticky; 
 top:0px;   
 z-index: 10;
+}
+nav.barra{
+  display: flex;
+  justify-content: flex-end;
+  background-color: #001e2c;
+  margin-bottom: 20px;
+}
+ul.list{
+  list-style-type: none;
+  gap: 10px;
+  display: flex;
+  margin-right: 15px ;
+  
+
+}
+a.links {
+  text-decoration: none;
+  color: white;
+}
+a.links:hover{
+  background-color: #004a6d;
+}
+a.links:visited{
+  color: greenyellow;
+}
+.container{
+    display: flex;
+    justify-content: center;
 }
 .card {
     width: 400px;
@@ -63,7 +91,8 @@ img.portadatarjeta{
 
 }
 
-button {
+a.btn {
+    text-decoration: none;
     padding: 20px;
     margin-top: 30px;
     color: white;
@@ -72,8 +101,166 @@ button {
     font-weight: bold;
     background-color: #00669F;
 }
+a.btn:hover{
+  background-color: #001e2c ;
+}
 footer {
     background-color: #00669F;
     color:white;
     text-align: center;
+}
+.btn-nuevacard{
+      position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #00669F;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,.25);
+  cursor: pointer;
+  z-index: 1000;
+  text-decoration: none;
+}
+.btn-nuevacard:hover{
+  background-color: #001e2c ;
+}
+
+/* ====== Estilos para index2 (formulario) ====== */
+
+.conteiner-btn{
+  height: 50px;
+  display: block;
+  margin-top: 30px;
+}
+.btn-volver{ 
+  border-radius:999px;
+  background-color: #0a6697;
+  padding: 15px;
+  margin: 30px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+
+}
+
+.contenedorgrande{
+  max-width: 780px;
+  margin: 40px auto;
+  padding: 40px 48px;
+  background: #0a6697;            
+  color: #fff;
+  border-radius: 28px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+
+.contenedorgrande h2{
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+  text-align: center;
+}
+.contenedorgrande h3{
+  margin: 0 0 24px;
+  text-align: center;
+  font-weight: 500;
+  color: rgba(255,255,255,.9);
+}
+
+.contenedorform{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 32px;
+  align-items: start;
+}
+
+.izq, .der{
+  display: grid;
+  gap: 14px;
+}
+
+label{ font-weight: 600; }
+
+input[type="text"],
+input[type="date"],
+input[type="file"],
+select,
+textarea{
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.25);
+  background: #ffffff;
+  color: #0f172a;
+  outline: none;
+  box-shadow: 0 2px 0 rgba(0,0,0,.06);
+}
+
+textarea{
+  min-height: 160px;
+  resize: vertical;
+}
+
+.der label{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 500;
+}
+
+.der hr{
+  border: none;
+  border-top: 1px solid rgba(255,255,255,.45);
+  margin: 8px 0 12px;
+  width: 100%;
+}
+
+form button{
+  display: block;
+  width: min(520px, 100%);
+  margin: 28px auto 0;
+  padding: 18px 20px;
+  border: 0;
+  border-radius: 16px;
+  background: #22d3b6;           
+  color: #042e2a;
+  font-size: 1.6rem;
+  font-weight: 800;
+  box-shadow: 0 10px 20px rgba(0,0,0,.25);  
+}
+
+@media (max-width: 720px){
+  .contenedorgrande{
+    margin: 24px 16px;
+    padding: 28px 20px;
+    border-radius: 22px;
+  }
+  .contenedorform{
+    display: flex;             
+    flex-direction: column;     
+    gap: 18px;                  
+  }
+  form button{
+    width: 100%;
+    font-size: 1.4rem;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 900px){
+
+    .container{
+        flex-direction: column;
+        align-items: center; 
+    }
+}
+@media (min-width:900px) and (max-width:1600px){
+    .container{
+        flex-wrap: wrap;
+    }
 }
